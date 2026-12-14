@@ -1,11 +1,10 @@
 # Electricity Billing System
 
 A Laravel 13 application for recording electricity usage and generating tiered tariff bills.
-Built for the iTools PHP skill test.
 
 ![CI](https://github.com/HaziziHamdan/electricity-billing-system/actions/workflows/ci.yml/badge.svg)
 
-**Live demo:** https://itools.hazizi.my/
+**Live demo:** https://billing.hazizi.my/
 
 > Hosted on a free tier: the first request after a period of inactivity may take up to a minute while the server wakes up.
 
